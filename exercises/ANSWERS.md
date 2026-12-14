@@ -1,6 +1,6 @@
 # Bài làm Ngày 27 · FinOps
 
-Họ tên: Do Duc Duan
+Họ tên: Đỗ Đức Duẩn
 Mã sinh viên: 2A202603590
 
 > Trả lời ngắn gọn, dẫn số liệu bạn chạy được. Câu hỏi đầy đủ nằm trong README của từng bài.
