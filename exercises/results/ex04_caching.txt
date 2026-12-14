@@ -1,0 +1,5 @@
+Không cache: $0.02140/req -> $64,200/tháng
+Cache hit 80%: $0.01004/req -> $30,120/tháng
+Hit rate hoà vốn (Sonnet, TTL 5m): 20.8%; TTL 1h: 51.3%
+prefix ổn định trước  : 9 hit / 1 miss
+order ID lên đầu      : 2 hit / 8 miss

@@ -1,0 +1,3 @@
+Tổng log: 50,000 -> giữ 8,538 (giảm 5.9x)
+ERROR giữ được: 98/98
+1M log/ngày, 4 KB/log: $2.10/ngày -> $0.36/ngày sau sampling
